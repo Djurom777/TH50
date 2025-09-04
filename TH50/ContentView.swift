@@ -1,6 +1,6 @@
 //
 //  ContentView.swift
-//  TH50
+//  Arcade Glow
 //
 //  Created by IGOR on 01/09/2025.
 //
@@ -9,16 +9,12 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
+        MainMenuView()
+            .environmentObject(GameDataManager())
     }
 }
 
 #Preview {
     ContentView()
+        .environmentObject(GameDataManager())
 }
