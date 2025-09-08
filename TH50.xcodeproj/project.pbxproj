@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		78CD00962E6F6148004D60A1 /* LoadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78CD00952E6F6148004D60A1 /* LoadingView.swift */; };
 		78CDFD2B2E69F1AF004D60A1 /* Launch Screen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 78CDFD2A2E69F1AF004D60A1 /* Launch Screen.storyboard */; };
 		78CDFD2D2E69F1EC004D60A1 /* Launch Screen 2.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 78CDFD2C2E69F1EC004D60A1 /* Launch Screen 2.storyboard */; };
 /* End PBXBuildFile section */
@@ -29,6 +30,7 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		78CD00952E6F6148004D60A1 /* LoadingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingView.swift; sourceTree = "<group>"; };
 		78CDFAE92E663331004D60A1 /* TH50.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TH50.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		78CDFAF72E663335004D60A1 /* TH50Tests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TH50Tests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		78CDFB012E663335004D60A1 /* TH50UITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TH50UITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -82,6 +84,7 @@
 		78CDFAE02E663331004D60A1 = {
 			isa = PBXGroup;
 			children = (
+				78CD00952E6F6148004D60A1 /* LoadingView.swift */,
 				78CDFD2A2E69F1AF004D60A1 /* Launch Screen.storyboard */,
 				78CDFD2C2E69F1EC004D60A1 /* Launch Screen 2.storyboard */,
 				78CDFAEB2E663331004D60A1 /* TH50 */,
@@ -247,6 +250,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				78CD00962E6F6148004D60A1 /* LoadingView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -420,7 +424,7 @@
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 15.4;
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = DJU.TH50;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
@@ -460,7 +464,7 @@
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 15.4;
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = DJU.TH50;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
